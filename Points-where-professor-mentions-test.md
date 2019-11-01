@@ -1,0 +1,2 @@
+Here are a list of points at which Dr. Marquest mentions test
+* Lecture 10_24-46:17: Talking about how correlation between to variables/parameters does not mean causation. Basically to test this would be doing the null hypothesis testing with the random distribution coming up with a similar pearson coefficient. 
